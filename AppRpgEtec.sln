@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppRpgEtec", "AppRpgEtec.csproj", "{81265464-A9C1-4DAF-AFF8-03A2FFFE2041}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{81265464-A9C1-4DAF-AFF8-03A2FFFE2041}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81265464-A9C1-4DAF-AFF8-03A2FFFE2041}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81265464-A9C1-4DAF-AFF8-03A2FFFE2041}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81265464-A9C1-4DAF-AFF8-03A2FFFE2041}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {20FC60C1-5A1C-4A4C-B12A-82D6BE1E8785}
+	EndGlobalSection
+EndGlobal
